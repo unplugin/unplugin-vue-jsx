@@ -67,7 +67,7 @@
   },
   "devDependencies": {
     "@babel/plugin-syntax-typescript": "^8.0.3",
-    "@sxzz/eslint-config": "^8.2.1",
+    "@sxzz/eslint-config": "^9.0.0",
     "@sxzz/prettier-config": "^2.3.1",
     "@types/node": "^26.1.1",
     "@typescript/native-preview": "7.0.0-dev.20260707.2",
